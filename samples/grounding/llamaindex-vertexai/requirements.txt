@@ -1,4 +1,4 @@
-google-cloud-aiplatform==1.82.0
-llama-index==0.12.22
+google-cloud-aiplatform==1.133.0
+llama-index==0.13.0
 llama-index-llms-vertex==0.4.3
 llama-index-embeddings-vertex==0.3.1
