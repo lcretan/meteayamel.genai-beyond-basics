@@ -1,3 +1,3 @@
 llm-guard
 numpy==1.26.4
-google-cloud-aiplatform==1.70.0
+google-cloud-aiplatform==1.133.0
